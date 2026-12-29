@@ -55,18 +55,52 @@
   text-decoration: overline;
 }
 
-/* 行内 MathJax 公式缩放与中文基线校准 */
-.vp-doc mjx-container:not([display="true"]) {
-  font-size: 0.94em !important;
-  vertical-align: -0.05em;
-  margin: 0 0.08em;
+/* 防止任何超宽元素在手机端把整页撑出视口 */
+.vp-doc {
+  overflow-x: clip;
 }
 
+.vp-doc p,
+.vp-doc li {
+  overflow-wrap: break-word;
+}
+
+/* 行内 MathJax 公式：缩放校准中文基线，超长行内公式在手机端自动局部横向滚动 */
+.vp-doc mjx-container:not([display="true"]) {
+  display: inline-block;
+  font-size: 0.94em !important;
+  vertical-align: -0.18em;
+  margin: 0 0.08em;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 块级 MathJax 公式：独占一行且支持横向滑动 */
 .vp-doc mjx-container[display="true"] {
+  display: block !important;
   overflow-x: auto;
   overflow-y: hidden;
   max-width: 100%;
   margin: 0.9rem 0;
+  padding: 4px 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.vp-doc mjx-container svg {
+  max-width: none;
+}
+
+/* 手机端进一步微调公式字号，减少需要横向滚动的频率 */
+@media (max-width: 640px) {
+  .vp-doc mjx-container:not([display="true"]) {
+    font-size: 0.88em !important;
+  }
+
+  .vp-doc mjx-container[display="true"] {
+    font-size: 0.9em !important;
+  }
 }
 
 /* 图片点击放大 Lightbox */

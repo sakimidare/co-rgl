@@ -1,9 +1,15 @@
 import DefaultTheme from 'vitepress/theme'
-import { onMounted, onUnmounted } from 'vue'
+import { h, onMounted, onUnmounted } from 'vue'
+import GiscusComment from './GiscusComment.vue'
 import './custom.css'
 
 export default {
   extends: DefaultTheme,
+  Layout() {
+    return h(DefaultTheme.Layout, null, {
+      'doc-after': () => h(GiscusComment),
+    })
+  },
   setup() {
     let overlay: HTMLDivElement | null = null
 
