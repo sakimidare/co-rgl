@@ -265,7 +265,7 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 **例 A.1** 证明反演律的推论等式 $\overline{X + Y + Z} = \overline{X}\cdot \overline{Y}\cdot \overline{Z}$ 成立。
 
-**证：**反演律为 $\overline{X + P} = \overline{X}\cdot \overline{P}$，用表达式 $Y + Z$ 替换等式变量 $P$，根据反演律，左边有 $\overline{X + (Y + Z)} = \overline{X} \cdot \overline{Y + Z} = \overline{X} \cdot (\overline{Y} \cdot \overline{Z}) = \overline{X} \cdot \overline{Y} \cdot \overline{Z}$，右边有 $\overline{X} \cdot \overline{Y + Z} = \overline{X} \cdot \overline{Y} \cdot \overline{Z}$，证毕。
+**证：** 反演律为 $\overline{X + P} = \overline{X}\cdot \overline{P}$，用表达式 $Y + Z$ 替换等式变量 $P$，根据反演律，左边有 $\overline{X + (Y + Z)} = \overline{X} \cdot \overline{Y + Z} = \overline{X} \cdot (\overline{Y} \cdot \overline{Z}) = \overline{X} \cdot \overline{Y} \cdot \overline{Z}$，右边有 $\overline{X} \cdot \overline{Y + Z} = \overline{X} \cdot \overline{Y} \cdot \overline{Z}$，证毕。
 
 推而广之，可得到摩根定律：$\overline{X_{1}+\cdots+X_{n}}=\overline{X_{1}}\cdot\cdots\cdot\overline{X_{n}}$，及 $\overline{X_{1}\cdot\cdots\cdot X_{n}}=\overline{X_{1}}+\cdots+\overline{X_{n}}$。
 
@@ -281,7 +281,7 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 **例 A.2** 证明反演律的推论等式 $\overline{X\cdot Y\cdot Z} = \overline{X} +\overline{Y} +\overline{Z}$ 成立。
 
-**证：**根据例 A.1 中反演律的推论有 $\overline{X + Y + Z} = \overline{X}\cdot\overline{Y}\cdot\overline{Z}$，函数 $F = \overline{X\cdot Y\cdot Z}$ 的对偶函数 $F^{*} = \overline{X + Y + Z} = \overline{X}\cdot\overline{Y}\cdot\overline{Z}$；函数 $G = \overline{X} +\overline{Y} +\overline{Z}$ 的对偶函数 $G^{*} = \overline{X}\cdot \overline{Y}\cdot \overline{Z}$，$F^{*} = G^{*}$，根据对偶规则，可得到 $\overline{X\cdot Y\cdot Z} = \overline{X} +\overline{Y} +\overline{Z}$，证毕。
+**证：** 根据例 A.1 中反演律的推论有 $\overline{X + Y + Z} = \overline{X}\cdot\overline{Y}\cdot\overline{Z}$，函数 $F = \overline{X\cdot Y\cdot Z}$ 的对偶函数 $F^{*} = \overline{X + Y + Z} = \overline{X}\cdot\overline{Y}\cdot\overline{Z}$；函数 $G = \overline{X} +\overline{Y} +\overline{Z}$ 的对偶函数 $G^{*} = \overline{X}\cdot \overline{Y}\cdot \overline{Z}$，$F^{*} = G^{*}$，根据对偶规则，可得到 $\overline{X\cdot Y\cdot Z} = \overline{X} +\overline{Y} +\overline{Z}$，证毕。
 
 使用对偶规则时需注意：必须对所有的逻辑常量、运算符进行变换；必须保证原函数中变量之间的运算顺序不变，必要时要加括号。
 
@@ -293,7 +293,7 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 **例 A.3** 求逻辑函数 $F = (A\cdot \overline{B} +C)\cdot D$ 的反函数。
 
-**解：** 根据反演规则，$\overline{F}=(\overline{A}+B)\cdot\overline{C}+\overline{D}$。
+**解：**  根据反演规则，$\overline{F}=(\overline{A}+B)\cdot\overline{C}+\overline{D}$。
 
 使用反演律，$\overline{F} = \overline{(A\cdot\overline{B} + C)\cdot D} = \overline{(A\cdot\overline{B} + C)} + \overline{D} = \overline{A\cdot\overline{B}}\cdot \overline{C} +\overline{D} = (\overline{A} +B)\cdot \overline{C} +\overline{D}$，证毕。
 
@@ -301,7 +301,7 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 **例 A.4** 证明 $(\overline{A}+\overline{B})(A+B)=A\oplus B$。
 
-**证：**根据反演规则：$\overline{(\overline{A} + \overline{B})(A + B)} = \overline{\overline{A} + \overline{B}} +\overline{A + B} = A\cdot B + \overline{A}\cdot \overline{B} = A\odot B$，有 $(\overline{A} + \overline{B})(A + B) = \overline{A \odot B} = A \oplus B$，证毕。
+**证：** 根据反演规则：$\overline{(\overline{A} + \overline{B})(A + B)} = \overline{\overline{A} + \overline{B}} +\overline{A + B} = A\cdot B + \overline{A}\cdot \overline{B} = A\odot B$，有 $(\overline{A} + \overline{B})(A + B) = \overline{A \odot B} = A \oplus B$，证毕。
 
 使用反演规则时需注意：必须对所有的逻辑常量、运算符、逻辑变量进行变换；必须保证原函数中变量之间的运算顺序不变；变量需要变换，而表达式的非运算不需要变换，如 $\overline{X + Y}$ 变换为 $\overline{X}\cdot\overline{Y}$。
 
@@ -425,15 +425,15 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 **例 A.5** 将逻辑函数 $F = ABC + A\overline{B}\overline{C} + AB\overline{C} + A\overline{B}C$ 化简为最简的与-或表达式。
 
-**解：** $F = ABC + A\overline{B}\overline{C} + AB\overline{C} + A\overline{B} C = AB(C + \overline{C}) + A\overline{B} (\overline{C} + C) = AB + A\overline{B} = A$。其中，利用分配律可得到 $ABC + AB\overline{C} = AB(C + \overline{C})$，利用互补律可得到 $AB(C + \overline{C}) = AB$。
+**解：**  $F = ABC + A\overline{B}\overline{C} + AB\overline{C} + A\overline{B} C = AB(C + \overline{C}) + A\overline{B} (\overline{C} + C) = AB + A\overline{B} = A$。其中，利用分配律可得到 $ABC + AB\overline{C} = AB(C + \overline{C})$，利用互补律可得到 $AB(C + \overline{C}) = AB$。
 
 **例 A.6** 将逻辑函数 $F = \overline{(AB + \overline{C})\overline{AC}}$ 化简为最简的与-或表达式。
 
-**解：** $F = \overline{(AB + \overline{C})\overline{AC}} = \overline{AB + \overline{C}} + \overline{\overline{AC}} = \overline{AB}C + AC = (\overline{A} + \overline{B})C + AC = (\overline{A} + \overline{B} + A)C = C$。其中，前 3 个等号利用了反演律，第 4 个等号利用了分配律，第 5 个等号利用了控制律。
+**解：**  $F = \overline{(AB + \overline{C})\overline{AC}} = \overline{AB + \overline{C}} + \overline{\overline{AC}} = \overline{AB}C + AC = (\overline{A} + \overline{B})C + AC = (\overline{A} + \overline{B} + A)C = C$。其中，前 3 个等号利用了反演律，第 4 个等号利用了分配律，第 5 个等号利用了控制律。
 
 **例 A.7** 将逻辑函数 $F = \overline{A}\overline{C}\overline{D} + \overline{B}\overline{C}\overline{D} + A\overline{B}D + \overline{B}CD$ 化简为最简的与-或表达式。
 
-**解：** $F = \overline{A}\overline{C}\overline{D} + \overline{B}\overline{C}\overline{D} + A\overline{B}D + \overline{B}CD$
+**解：**  $F = \overline{A}\overline{C}\overline{D} + \overline{B}\overline{C}\overline{D} + A\overline{B}D + \overline{B}CD$
 
 $$
 = \overline{A}\overline{B}\overline{C}\overline{D} + \overline{A}B\overline{C}\overline{D} + \overline{A}\overline{B}\overline{C}\overline{D} + A\overline{B}\overline{C}\overline{D} + A\overline{B}\overline{C}D + A\overline{B}CD + \overline{A}\overline{B}CD + A\overline{B}CD \text{（互补律）}
@@ -512,7 +512,7 @@ $$
 
 **例 A.8** 化简逻辑函数 $F = f(A, B, C, D) = \sum m(0, 3, 4, 6, 7, 9, 12, 14, 15)$。
 
-**解：** （1）该逻辑函数的卡诺图如图 A.14 所示。
+**解：**  （1）该逻辑函数的卡诺图如图 A.14 所示。
 
 ![图A.14 例A.8卡诺图](../images/ch07/p292_b24.png)
 
