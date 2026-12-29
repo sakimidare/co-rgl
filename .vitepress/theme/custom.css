@@ -65,16 +65,17 @@
   overflow-wrap: break-word;
 }
 
-/* 行内 MathJax 公式：缩放校准中文基线，超长行内公式在手机端自动局部横向滚动 */
+/* 行内 MathJax 公式：保持 inline 原生基线对齐，超宽单条行内公式在窄屏下自动等比缩入视口 */
 .vp-doc mjx-container:not([display="true"]) {
-  display: inline-block;
+  display: inline;
   font-size: 0.94em !important;
-  vertical-align: -0.18em;
   margin: 0 0.08em;
+}
+
+.vp-doc mjx-container:not([display="true"]) svg {
+  display: inline;
   max-width: 100%;
-  overflow-x: auto;
-  overflow-y: hidden;
-  -webkit-overflow-scrolling: touch;
+  height: auto;
 }
 
 /* 块级 MathJax 公式：独占一行且支持横向滑动 */
@@ -88,7 +89,7 @@
   -webkit-overflow-scrolling: touch;
 }
 
-.vp-doc mjx-container svg {
+.vp-doc mjx-container[display="true"] svg {
   max-width: none;
 }
 
