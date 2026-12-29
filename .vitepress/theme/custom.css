@@ -1,0 +1,94 @@
+/* 教材插图居中、自适应宽度、可点击放大 */
+.vp-doc img {
+  display: block;
+  margin: 1.1rem auto 0.45rem;
+  max-width: 100%;
+  border-radius: 6px;
+  background-color: #ffffff;
+  padding: 6px;
+  cursor: zoom-in;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.vp-doc img:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 图注与表注统一居中样式 */
+.vp-doc p.fig-caption {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--vp-c-text-2);
+  margin: 0.25rem 0 1.25rem;
+  line-height: 1.5;
+}
+
+.vp-doc p.table-caption {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  margin: 1.25rem 0 0.4rem;
+  line-height: 1.5;
+}
+
+/* HTML 复杂合并单元格表格美化（窄表居中，宽表在正文区内横向滚动，绝不压到右侧目录） */
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.5rem auto 1.25rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.vp-doc th,
+.vp-doc td {
+  border: 1px solid var(--vp-c-divider);
+  padding: 5px 9px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.vp-doc .overline {
+  text-decoration: overline;
+}
+
+/* 行内 MathJax 公式缩放与中文基线校准 */
+.vp-doc mjx-container:not([display="true"]) {
+  font-size: 0.94em !important;
+  vertical-align: -0.05em;
+  margin: 0 0.08em;
+}
+
+.vp-doc mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  margin: 0.9rem 0;
+}
+
+/* 图片点击放大 Lightbox */
+.vp-img-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  cursor: zoom-out;
+  backdrop-filter: blur(3px);
+}
+
+.vp-img-lightbox img {
+  max-width: 94vw;
+  max-height: 92vh;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  object-fit: contain;
+}
