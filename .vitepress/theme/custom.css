@@ -23,6 +23,45 @@
   line-height: 1.5;
 }
 
+.vp-doc p.sub-caption {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--vp-c-text-2);
+  margin: -0.75rem 0 1.15rem;
+  line-height: 1.45;
+}
+
+/* 宽屏左右并排子图/子表容器，窄屏自动换行堆叠 */
+.vp-doc .subfig-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 1.25rem 2rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.vp-doc .subfig-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+}
+
+.vp-doc .subfig-item table {
+  margin: 0.25rem auto 0.6rem;
+}
+
+.vp-doc .subfig-item img {
+  margin: 0.25rem auto 0.45rem;
+  max-height: 220px;
+  width: auto;
+}
+
+.vp-doc .subfig-item p.sub-caption {
+  margin: 0.2rem 0 0;
+}
+
 .vp-doc p.table-caption {
   text-align: center;
   font-size: 0.9rem;

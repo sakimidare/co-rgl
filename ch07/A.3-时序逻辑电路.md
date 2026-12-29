@@ -300,11 +300,20 @@ T 触发器常用于实现分频器或计数器。例如，图 A.44(b)中，$\ma
 
 由此，可得到如图 A.55 所示的状态转换图及状态转换表。
 
+<div class="subfig-row">
+<div class="subfig-item">
+
 ![p310_b15](../images/ch07/p310_m15.png)
+
+</div>
+<div class="subfig-item">
 
 <table><tr><td rowspan="2">现态 S</td><td colspan="2">次态 S<sup>&#42;</sup> /输出 Z</td></tr><tr><td>X=0</td><td>X=1</td></tr><tr><td>S<sub>0</sub></td><td>S<sub>0</sub>/0</td><td>S<sub>1</sub>/0</td></tr><tr><td>S<sub>1</sub></td><td>S<sub>2</sub>/0</td><td>S<sub>1</sub>/0</td></tr><tr><td>S<sub>2</sub></td><td>S<sub>0</sub>/0</td><td>S<sub>3</sub>/1</td></tr><tr><td>S<sub>3</sub></td><td>S<sub>2</sub>/0</td><td>S<sub>1</sub>/0</td></tr></table>
 
-（b）状态转换表
+<p class="sub-caption">（b）状态转换表</p>
+
+</div>
+</div>
 
 <p class="fig-caption">图 A.55 检测 101 序列的状态转换图及状态转换表</p>
 
@@ -372,11 +381,20 @@ T 触发器常用于实现分频器或计数器。例如，图 A.44(b)中，$\ma
 
 由此，可以得到如图 A.59 所示的状态转换图及状态转换表。
 
+<div class="subfig-row">
+<div class="subfig-item">
+
 ![p312_b14](../images/ch07/p312_m14.png)
+
+</div>
+<div class="subfig-item">
 
 <table><tr><td rowspan="2">现态 S</td><td colspan="3">次态 S<sup>&#42;</sup> /输出 YZ</td></tr><tr><td>AB=00</td><td>AB=01</td><td>AB=10</td></tr><tr><td>S<sub>0</sub></td><td>S<sub>0</sub>/00</td><td>S<sub>1</sub>/00</td><td>S<sub>2</sub>/00</td></tr><tr><td>S<sub>1</sub></td><td>S<sub>1</sub>/00</td><td>S<sub>2</sub>/00</td><td>S<sub>0</sub>/10</td></tr><tr><td>S<sub>2</sub></td><td>S<sub>2</sub>/00</td><td>S<sub>0</sub>/10</td><td>S<sub>0</sub>/11</td></tr></table>
 
-（b）状态转换表
+<p class="sub-caption">（b）状态转换表</p>
+
+</div>
+</div>
 
 <p class="fig-caption">图 A.59 例 A.18 的状态转换图及状态转换表</p>
 

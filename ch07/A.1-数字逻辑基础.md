@@ -321,6 +321,9 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 为了便于逻辑化简，卡诺图要求：在每行的相邻单元格、每列的相邻单元格中，输入信号的取值组合中只有一个不同（如 01→11→10），首行与尾行、首列与尾列均认为是相邻单元格。
 
+<div class="subfig-row">
+<div class="subfig-item">
+
 | A B C | F |
 | --- | --- |
 | 0 0 0 | 0 |
@@ -332,7 +335,10 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 | 1 1 0 | 1 |
 | 1 1 1 | 1 |
 
-（a）真值表
+<p class="sub-caption">（a）真值表</p>
+
+</div>
+<div class="subfig-item">
 
 | AB C | 0 | 1 |
 | --- | --- | --- |
@@ -346,7 +352,10 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 | 0 | 0 | 0 | 1 | 0 |
 | 1 | 0 | 1 | 1 | 1 |
 
-（b）卡诺图
+<p class="sub-caption">（b）卡诺图</p>
+
+</div>
+</div>
 
 <p class="fig-caption">图 A.11 3 人表决器的真值表及卡诺图</p>
 
@@ -452,26 +461,38 @@ $$
 
 在卡诺图中，输出值为 1 的单元格称为“1 单元”，每个单元格代表一个最小项，如图 A.13(a)、图 A.13(b)所示。
 
+<div class="subfig-row">
+<div class="subfig-item">
+
 | A\\BC | 00 | 01 | 11 | 10 |
 | --- | --- | --- | --- | --- |
 | 0 | 1 | 0 | 1 | 1 |
 | 1 | 0 | 1 | 1 | 1 |
 
-（a）卡诺图示例
+<p class="sub-caption">（a）卡诺图示例</p>
+
+</div>
+<div class="subfig-item">
 
 | A\\BC | 00 | 01 | 11 | 10 |
 | --- | --- | --- | --- | --- |
 | 0 | $\overline{A} \overline{B} \overline{C}$ | $\overline{A} \overline{B} C$ | $\overline{A} BC$ | $\overline{A} B\overline{C}$ |
 | 1 | $A\overline{B}\overline{C}$ | $A\overline{B} C$ | $ABC$ | $AB\overline{C}$ |
 
-（b）对应的最小项
+<p class="sub-caption">（b）对应的最小项</p>
+
+</div>
+<div class="subfig-item">
 
 | A\\BC | 00 | 01 | 11 | 10 |
 | --- | --- | --- | --- | --- |
 | 0 | $\overline{A} \overline{B} \overline{C}$ | $\overline{A} \overline{B} C$ | $\overline{A} BC$ | $\overline{A} B\overline{C}$ |
 | 1 | $A\overline{B} \overline{C}$ | $A\overline{B} C$ | $ABC$ | $AB\overline{C}$ |
 
-（c）相邻“1 单元”的合并
+<p class="sub-caption">（c）相邻“1 单元”的合并</p>
+
+</div>
+</div>
 
 <p class="fig-caption">图 A.13 卡诺图的单元格合并</p>
 
@@ -520,7 +541,7 @@ $$
 | 11 | d | d | d | d |
 | 10 | 1 | 1 | d | d |
 
-（a）卡诺图
+<p class="sub-caption">（a）卡诺图</p>
 
 ![图 A.15 四舍五入进位函数的化简](../images/ch07/p293_m11.png)
 
