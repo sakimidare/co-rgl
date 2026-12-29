@@ -345,7 +345,18 @@ T 触发器常用于实现分频器或计数器。例如，图 A.44(b)中，$\ma
 
 （2）获得特征方程。输出方程及状态方程可以由状态转换表获得，激励方程需要根据存储单元的组织结果获得。
 
-在示例中，由图 A.56 可得到，输出方程 $Z = Q_{1}Q_{0}X$，状态方程 $D_{1} = Q_{1}^{*} = \overline{Q}_{1}Q_{0}\overline{X}$、$D_{0} = Q_{0}^{*} = \overline{Q}_{1}Q_{0}\overline{X} + (\overline{Q}_{1}\overline{Q}_{0} + \overline{Q}_{1}Q_{0} + Q_{1}Q_{0})X = \overline{Q}_{1}Q_{0} + (\overline{Q}_{1} + Q_{0})X = \overline{Q}_{1}Q_{0} + (\overline{Q_{1}\overline{Q}_{0}} + Q_{1}\overline{Q}_{0})X = \overline{Q}_{1}Q_{0} + X$，其中，$Q_{i}^{*}$ 表示次态，$Q_{0}^{*}$ 在化简时添加了无关项 $Q_{1}\overline{Q}_{0}X$。由于存储单元的 2 个 D 触发器采用同步控制方式，因此，激励方程 $Y_{1} = D_{1}$、$Y_{0} = D_{0}$。
+在示例中，由图 A.56 可得到，输出方程 $Z = Q_{1}Q_{0}X$，状态方程 $D_{1} = Q_{1}^{*} = \overline{Q}_{1}Q_{0}\overline{X}$、
+
+$$
+\begin{aligned}
+D_{0} &= Q_{0}^{*} \\
+&= \overline{Q}_{1}Q_{0}\overline{X} + (\overline{Q}_{1}\overline{Q}_{0} + \overline{Q}_{1}Q_{0} + Q_{1}Q_{0})X \\
+&= \overline{Q}_{1}Q_{0} + (\overline{Q}_{1} + Q_{0})X \\
+&= \overline{Q}_{1}Q_{0} + (\overline{Q_{1}\overline{Q}_{0}} + Q_{1}\overline{Q}_{0})X = \overline{Q}_{1}Q_{0} + X
+\end{aligned}
+$$
+
+其中，$Q_{i}^{*}$ 表示次态，$Q_{0}^{*}$ 在化简时添加了无关项 $Q_{1}\overline{Q}_{0}X$。由于存储单元的 2 个 D 触发器采用同步控制方式，因此，激励方程 $Y_{1} = D_{1}$、$Y_{0} = D_{0}$。
 
 （3）画出逻辑电路图。用元器件及连线实现存储单元及 3 个特征方程。
 
@@ -559,11 +570,18 @@ T 触发器常用于实现分频器或计数器。例如，图 A.44(b)中，$\ma
 对十进制加法计数器而言，计数值的变化特征是 0000→0001→…→1001→0000。相对于二进制加法计数，在采用图 A.72 的结构实现时，由于存在 1001→0000，可见，$Q_{0}$、$Q_{2}$ 不受影响，$Q_{1}$ 需要增加限制条件（$Q_{3}Q_{2}Q_{1}Q_{0}\neq 1001$），$Q_{3}$ 需要增加翻转条件（$Q_{3}Q_{2}Q_{1}Q_{0} = 1001$），因此，各个位的次态函数、计数进位信号逻辑函数分别为
 
 $$
-Q_{0}^{*} = \overline{Q}_{0},\quad Q_{1}^{*} = \left(\overline{Q}_{3} + Q_{2} + Q_{1} + \overline{Q}_{0}\right) Q_{0} \overline{Q}_{1} = \left(\overline{Q}_{3} + Q_{2}\right) Q_{0} \overline{Q}_{1},\quad Q_{2}^{*} = Q_{1} Q_{0} \overline{Q}_{2},
+\begin{aligned}
+Q_{0}^{*} &= \overline{Q}_{0} \\
+Q_{1}^{*} &= \left(\overline{Q}_{3} + Q_{2} + Q_{1} + \overline{Q}_{0}\right) Q_{0} \overline{Q}_{1} = \left(\overline{Q}_{3} + Q_{2}\right) Q_{0} \overline{Q}_{1} \\
+Q_{2}^{*} &= Q_{1} Q_{0} \overline{Q}_{2},
+\end{aligned}
 $$
 
 $$
-Q_{3}^{*} = (Q_{2} Q_{1} Q_{0} + Q_{3} \overline{Q}_{2} \overline{Q}_{1} Q_{0}) \overline{Q}_{3} = Q_{2} Q_{1} Q_{0} \overline{Q}_{3};\quad \mathrm{CO} = Q_{3} \overline{Q}_{2} \overline{Q}_{1} Q_{0}.
+\begin{aligned}
+Q_{3}^{*} &= (Q_{2} Q_{1} Q_{0} + Q_{3} \overline{Q}_{2} \overline{Q}_{1} Q_{0}) \overline{Q}_{3} = Q_{2} Q_{1} Q_{0} \overline{Q}_{3} \\
+\mathrm{CO} &= Q_{3} \overline{Q}_{2} \overline{Q}_{1} Q_{0}.
+\end{aligned}
 $$
 
 <!-- page 318 of 335 -->
@@ -571,7 +589,11 @@ $$
 对二进制减法计数器而言，计数值的变化特征是 1111→…→0001→0000→1111。相对于二进制加法计数，进位条件变成借位条件。根据减法的运算特征，各个位的借位条件为：$Q_{0}$ 一直有借位，$Q_{1}$ 在 $Q_{0} = 0$ 时有借位，$Q_{2}$ 在 $Q_{1} = Q_{0} = 0$ 时有借位，$Q_{3}$ 在 $Q_{2} = Q_{1} = Q_{0} = 0$ 时有借位。在采用图 A.72 的结构实现时，各个位的次态函数、计数进位信号逻辑函数分别为
 
 $$
-Q_{0}^{*} = \overline{Q}_{0},\quad Q_{1}^{*} = (\overline{Q}_{0}) \overline{Q}_{1},\quad Q_{2}^{*} = (\overline{Q}_{1} \overline{Q}_{0}) \overline{Q}_{2},\quad Q_{3}^{*} = (\overline{Q}_{2} \overline{Q}_{1} \overline{Q}_{0}) \overline{Q}_{3};
+\begin{aligned}
+Q_{0}^{*} &= \overline{Q}_{0}, \quad Q_{1}^{*} = (\overline{Q}_{0}) \overline{Q}_{1} \\
+Q_{2}^{*} &= (\overline{Q}_{1} \overline{Q}_{0}) \overline{Q}_{2} \\
+Q_{3}^{*} &= (\overline{Q}_{2} \overline{Q}_{1} \overline{Q}_{0}) \overline{Q}_{3};
+\end{aligned}
 $$
 
 $$

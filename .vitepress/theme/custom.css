@@ -4,14 +4,24 @@
   margin: 1.1rem auto 0.45rem;
   max-width: 100%;
   border-radius: 6px;
-  background-color: #ffffff;
-  padding: 6px;
+  background-color: transparent;
+  padding: 4px;
   cursor: zoom-in;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.2s ease;
 }
 
 .vp-doc img:hover {
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 暗黑模式下：矢量/线条教材图自动反色融入深色背景，排除封面(p001_b06)与内存实物照(p121_m11) */
+html.dark .vp-doc img:not([src*="p001_b06"]):not([src*="p121_m11"]) {
+  filter: invert(0.895) hue-rotate(180deg);
+}
+
+html.dark .vp-doc img[src*="p001_b06"],
+html.dark .vp-doc img[src*="p121_m11"] {
+  filter: brightness(0.92);
 }
 
 /* 图注与表注统一居中样式 */
@@ -165,4 +175,15 @@
   border-radius: 8px;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
   object-fit: contain;
+}
+
+html.dark .vp-img-lightbox img:not([src*="p001_b06"]):not([src*="p121_m11"]) {
+  filter: invert(0.895) hue-rotate(180deg);
+  background: #ffffff;
+}
+
+html.dark .vp-img-lightbox img[src*="p001_b06"],
+html.dark .vp-img-lightbox img[src*="p121_m11"] {
+  background: #1b1b1f;
+  filter: brightness(0.95);
 }

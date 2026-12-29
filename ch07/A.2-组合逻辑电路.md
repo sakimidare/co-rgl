@@ -193,7 +193,10 @@ $$
 根据功能表，相应的逻辑表达式为
 
 $$
-\overline{Y_{0}} = \overline{\overline{E}}\overline{A_{1}}\overline{A_{0}},\quad \overline{Y_{1}} = \overline{\overline{E}}\overline{A_{1}}A_{0},\quad \overline{Y_{2}} = \overline{\overline{E}}A_{1}\overline{A_{0}},\quad \overline{Y_{3}} = \overline{\overline{E}}A_{1}A_{0}
+\begin{aligned}
+\overline{Y_{0}} &= \overline{\overline{E}}\overline{A_{1}}\overline{A_{0}}, \quad \overline{Y_{1}} = \overline{\overline{E}}\overline{A_{1}}A_{0} \\
+\overline{Y_{2}} &= \overline{\overline{E}}A_{1}\overline{A_{0}}, \quad \overline{Y_{3}} = \overline{\overline{E}}A_{1}A_{0}
+\end{aligned}
 $$
 
 根据逻辑表达式，带控制端的 2-4 译码器的逻辑电路图如图 A.27(c) 所示。
@@ -279,11 +282,17 @@ $Y_{1}Y_{0} = 10$ 时，$F=1$；$Y_{1}Y_{0} = 11$ 时，$F = X_{1}X_{0}$。
 根据真值表，可以得到加法和 $F$ 及高位进位 $C_{\mathrm{out}}$ 的逻辑表达式：
 
 $$
-F = \overline{A}\overline{B}C_{\mathrm{in}} + \overline{A}B\overline{C_{\mathrm{in}}} + A\overline{B}\overline{C_{\mathrm{in}}} + ABC_{\mathrm{in}} = \overline{(A \oplus B)}C_{\mathrm{in}} + (A \oplus B)\overline{C_{\mathrm{in}}} = A \oplus B \oplus C_{\mathrm{in}}
+\begin{aligned}
+F &= \overline{A}\overline{B}C_{\mathrm{in}} + \overline{A}B\overline{C_{\mathrm{in}}} + A\overline{B}\overline{C_{\mathrm{in}}} + ABC_{\mathrm{in}} \\
+&= \overline{(A \oplus B)}C_{\mathrm{in}} + (A \oplus B)\overline{C_{\mathrm{in}}} = A \oplus B \oplus C_{\mathrm{in}}
+\end{aligned}
 $$
 
 $$
-C_{\mathrm{out}} = \overline{A}BC_{\mathrm{in}} + A\overline{B}C_{\mathrm{in}} + AB\overline{C_{\mathrm{in}}} + ABC_{\mathrm{in}} = (A \oplus B)C_{\mathrm{in}} + AB
+\begin{aligned}
+C_{\mathrm{out}} &= \overline{A}BC_{\mathrm{in}} + A\overline{B}C_{\mathrm{in}} + AB\overline{C_{\mathrm{in}}} + ABC_{\mathrm{in}} \\
+&= (A \oplus B)C_{\mathrm{in}} + AB
+\end{aligned}
 $$
 
 根据逻辑表达式，所得到的一位全加器逻辑电路，如图 A.32(c) 所示。

@@ -421,7 +421,14 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 
 （5）利用分配律、结合律，可以得到消除冗余项的公式 $XY + \overline{X}Z + YZ = XY + \overline{X}Z$，$(X + Y)(\overline{X} + Z)(Y + Z) = (X + Y)(\overline{X} + Z)$。
 
-公式的证明如下：$XY + \overline{X}Z + YZ = XY + \overline{X}Z + (X + \overline{X})YZ = XY + \overline{X}Z + XYZ + \overline{X}YZ = XY(1 + Z) + \overline{X}Z(1 + Y) = XY + \overline{X}Z$。
+公式的证明如下：
+
+$$
+\begin{aligned}
+XY + \overline{X}Z + YZ &= XY + \overline{X}Z + (X + \overline{X})YZ = XY + \overline{X}Z + XYZ + \overline{X}YZ \\
+&= XY(1 + Z) + \overline{X}Z(1 + Y) = XY + \overline{X}Z
+\end{aligned}
+$$
 
 **例 A.5** 将逻辑函数 $F = ABC + A\overline{B}\overline{C} + AB\overline{C} + A\overline{B}C$ 化简为最简的与-或表达式。
 
@@ -436,7 +443,10 @@ CMOS 电路中的 NMOS、PMOS 串联连接，它们又共用栅极，导致两�
 **解：**  $F = \overline{A}\overline{C}\overline{D} + \overline{B}\overline{C}\overline{D} + A\overline{B}D + \overline{B}CD$
 
 $$
-= \overline{A}\overline{B}\overline{C}\overline{D} + \overline{A}B\overline{C}\overline{D} + \overline{A}\overline{B}\overline{C}\overline{D} + A\overline{B}\overline{C}\overline{D} + A\overline{B}\overline{C}D + A\overline{B}CD + \overline{A}\overline{B}CD + A\overline{B}CD \text{（互补律）}
+\begin{aligned}
+ &= \overline{A}\overline{B}\overline{C}\overline{D} + \overline{A}B\overline{C}\overline{D} + \overline{A}\overline{B}\overline{C}\overline{D} + A\overline{B}\overline{C}\overline{D} + A\overline{B}\overline{C}D \\
+&\quad + A\overline{B}CD + \overline{A}\overline{B}CD + A\overline{B}CD \text{（互补律）}
+\end{aligned}
 $$
 
 $$
